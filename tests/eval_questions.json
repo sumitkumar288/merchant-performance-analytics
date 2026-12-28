@@ -1,0 +1,14 @@
+[
+ {"question": "What was total approved spend in 2019?", "sql": "SELECT SUM(approved_spend) FROM agg_category_month WHERE txn_year = 2019"},
+ {"question": "How many transactions failed in 2018?", "sql": "SELECT SUM(failed_transactions) FROM agg_category_month WHERE txn_year = 2018"},
+ {"question": "Which category group had the highest approved spend in 2019?", "sql": "SELECT category_group FROM agg_category_month WHERE txn_year = 2019 GROUP BY 1 ORDER BY SUM(approved_spend) DESC LIMIT 1"},
+ {"question": "Which channel has the highest failure rate in 2019?", "sql": "SELECT channel FROM agg_category_month WHERE txn_year = 2019 GROUP BY 1 ORDER BY SUM(failed_transactions) / SUM(transactions) DESC LIMIT 1"},
+ {"question": "Which month in 2019 had the lowest approved spend?", "sql": "SELECT month_start FROM agg_category_month WHERE txn_year = 2019 GROUP BY 1 ORDER BY SUM(approved_spend) LIMIT 1"},
+ {"question": "What was the total refund value for Department stores in 2019?", "sql": "SELECT SUM(refund_value) FROM agg_category_month WHERE txn_year = 2019 AND category = 'Department stores'"},
+ {"question": "Which single category gained the most spend from 2018 to 2019?", "sql": "SELECT category FROM category_growth_drivers ORDER BY spend_change DESC LIMIT 1"},
+ {"question": "What share of 2019 spend comes from the top 10% of merchants?", "sql": "SELECT share_of_spend_pct FROM merchant_segments WHERE segment LIKE '1.%'"},
+ {"question": "How many established merchants are declining?", "sql": "SELECT COUNT(*) FROM declining_merchants"},
+ {"question": "How many online transactions were there in Restaurants in 2018?", "sql": "SELECT SUM(transactions) FROM agg_category_month WHERE txn_year = 2018 AND channel = 'Online' AND category = 'Restaurants'"},
+ {"question": "What was approved spend in 2023?", "sql": null},
+ {"question": "What are the names and ages of our top customers?", "sql": null}
+]

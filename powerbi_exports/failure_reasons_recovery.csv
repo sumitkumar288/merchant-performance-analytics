@@ -1,0 +1,12 @@
+channel,reason,failures,share_of_channel_pct,recovered_24h_pct,failed_value,unrecovered_value
+Chip,Insufficient balance,11653,67.6,36.3,879505.22,551580.22
+Swipe,Insufficient balance,2680,65.4,35.3,207211.17,133953.46
+Online,Card details entry error,2746,56.1,46.0,153814.79,89856.43
+Chip,Bad PIN,3126,18.1,32.7,138902.87,88019.36
+Online,Insufficient balance,1741,35.6,41.0,128856.52,82757.93
+Chip,Technical glitch,2373,13.8,33.1,124490.12,79925.37
+Swipe,Bad PIN,779,19.0,32.7,36349.34,22501.16
+Swipe,Technical glitch,614,15.0,34.4,31943.88,20778.12
+Online,Technical glitch,405,8.3,49.6,25107.71,13256.41
+Chip,Card details entry error,79,0.5,44.3,3793.32,2267.82
+Swipe,Card details entry error,25,0.6,56.0,1026.81,503.48

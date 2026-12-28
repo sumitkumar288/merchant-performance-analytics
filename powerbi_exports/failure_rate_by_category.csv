@@ -1,0 +1,90 @@
+category_group,category,channel,transactions,failed,failure_rate_pct,index_vs_average,failed_value
+Travel & Transport,Travel agencies,Online,2195,96,4.37,2.74,19193.07
+Entertainment & Digital,Theatre & event tickets,Online,2831,109,3.85,2.41,9120.67
+Travel & Transport,Commuter transport,Swipe,1100,38,3.45,2.16,3186.53
+Travel & Transport,Commuter transport,Chip,9880,332,3.36,2.1,26786.52
+Utilities & Telecom,Telecom services,Online,14725,462,3.14,1.96,50870.98
+Utilities & Telecom,Cable & streaming TV,Online,6503,195,3.0,1.88,26678.0
+Financial & Professional,Money transfer,Chip,60766,1803,2.97,1.86,166920.0
+Entertainment & Digital,Online casinos,Online,2297,68,2.96,1.85,7817.12
+Health,Opticians,Chip,1893,55,2.91,1.82,6851.07
+Retail,Department stores,Online,16846,485,2.88,1.8,33779.05
+Financial & Professional,Money transfer,Swipe,14172,405,2.86,1.79,41440.0
+Utilities & Telecom,Utilities,Online,10800,299,2.77,1.73,32020.69
+Entertainment & Digital,Horse & dog racing,Chip,1886,52,2.76,1.73,5151.35
+Retail,Family clothing,Online,1181,31,2.62,1.64,2187.18
+Travel & Transport,Car rental (branded),Chip,4144,107,2.58,1.62,15615.6
+Entertainment & Digital,Theatre & event tickets,Chip,2007,50,2.49,1.56,5239.68
+Retail,Family clothing,Chip,6665,157,2.36,1.47,12051.36
+Entertainment & Digital,Betting & casinos,Chip,2697,63,2.34,1.46,6451.86
+Retail,Shoe stores,Chip,1111,26,2.34,1.46,2712.11
+Utilities & Telecom,Utilities,Chip,16942,393,2.32,1.45,44246.12
+Retail,Wholesale clubs,Swipe,14407,330,2.29,1.43,26659.63
+Travel & Transport,Hotels (branded),Chip,9281,211,2.27,1.42,38098.72
+Services,Cleaning services,Online,3544,78,2.2,1.38,3652.92
+Retail,Family clothing,Swipe,1824,40,2.19,1.37,3328.61
+Financial & Professional,Insurance,Online,3339,73,2.19,1.37,13674.67
+Entertainment & Digital,Betting & casinos,Swipe,1328,29,2.18,1.37,3066.79
+Retail,Women's clothing,Chip,1169,25,2.14,1.34,2068.73
+Travel & Transport,Tolls & bridge fees,Online,93184,1992,2.14,1.34,74382.07
+Retail,Wholesale clubs,Chip,63750,1320,2.07,1.3,97889.52
+Utilities & Telecom,Utilities,Swipe,4086,84,2.06,1.29,10079.74
+Travel & Transport,Hotels & lodging (other),Chip,1120,23,2.05,1.29,3306.69
+Retail,Sports apparel,Chip,1751,34,1.94,1.22,2387.38
+Retail,Department stores,Swipe,8135,157,1.93,1.21,11154.67
+Utilities & Telecom,Telecom services,Swipe,2516,48,1.91,1.19,5433.73
+Utilities & Telecom,Telecom services,Chip,11218,211,1.88,1.18,22580.35
+Retail,Department stores,Chip,37004,692,1.87,1.17,49751.69
+Retail,Drug stores & pharmacies,Swipe,18913,344,1.82,1.14,23079.61
+Health,Dentists,Chip,3452,62,1.8,1.12,8257.65
+Travel & Transport,Taxis & rideshare,Online,43425,771,1.78,1.11,19956.12
+Health,Medical services (other),Chip,1716,30,1.75,1.09,3263.56
+Retail,Home furnishings,Swipe,2021,35,1.73,1.08,1852.02
+Fuel & Auto,Auto service shops,Swipe,13132,222,1.69,1.06,13761.7
+Retail,Home furnishings,Chip,9142,154,1.68,1.05,9273.17
+Fuel & Auto,Service stations,Chip,115290,1902,1.65,1.03,121192.03
+Fuel & Auto,Auto service shops,Chip,51338,831,1.62,1.01,55899.34
+Services,Beauty & barber shops,Swipe,2836,45,1.59,0.99,2351.63
+Retail,Building materials,Swipe,3838,61,1.59,0.99,3284.85
+Entertainment & Digital,Digital media,Online,8156,130,1.59,1.0,1709.43
+Financial & Professional,Insurance,Chip,2837,45,1.59,0.99,6050.66
+Retail,Drug stores & pharmacies,Chip,80577,1271,1.58,0.99,86441.25
+Retail,Art & craft supplies,Chip,7266,114,1.57,0.98,5984.9
+Travel & Transport,Hotels (branded),Swipe,3584,56,1.56,0.98,10823.5
+Services,Beauty & barber shops,Chip,10896,166,1.52,0.95,9169.77
+Fuel & Auto,Service stations,Swipe,28794,422,1.47,0.92,27136.48
+Health,Chiropractors,Chip,1297,19,1.46,0.92,2581.51
+Retail,Discount stores,Chip,26017,373,1.43,0.9,19527.41
+Food & Grocery,Convenience & specialty food,Swipe,26637,377,1.42,0.89,18813.3
+Health,Podiatrists,Chip,1272,18,1.42,0.89,2377.41
+Services,Cleaning services,Chip,2305,32,1.39,0.87,1483.21
+Retail,Art & craft supplies,Swipe,1653,23,1.39,0.87,1003.03
+Food & Grocery,Convenience & specialty food,Chip,122162,1665,1.36,0.85,87193.98
+Retail,Building materials,Chip,18020,237,1.32,0.82,12479.36
+Travel & Transport,Car rental (branded),Swipe,1233,16,1.3,0.81,2366.48
+Health,Doctors,Chip,2584,33,1.28,0.8,4664.31
+Retail,Discount stores,Swipe,5914,75,1.27,0.79,4057.52
+Retail,Hardware stores,Chip,3640,45,1.24,0.77,2451.38
+Entertainment & Digital,Movie theatres,Chip,14534,171,1.18,0.74,5167.11
+Food & Grocery,Grocery stores,Swipe,41149,481,1.17,0.73,23092.96
+Food & Grocery,Grocery stores,Chip,164532,1874,1.14,0.71,90971.08
+Food & Grocery,Fast food,Swipe,13161,147,1.12,0.7,5137.27
+Services,Laundry services,Chip,3351,37,1.1,0.69,753.65
+Entertainment & Digital,Movie theatres,Swipe,4034,44,1.09,0.68,1355.45
+Food & Grocery,Restaurants,Swipe,25092,255,1.02,0.64,10947.64
+Food & Grocery,Fast food,Chip,50707,511,1.01,0.63,19225.05
+Food & Grocery,Restaurants,Chip,102581,1035,1.01,0.63,39467.62
+Travel & Transport,Taxis & rideshare,Chip,23381,225,0.96,0.6,6113.91
+Food & Grocery,Liquor stores,Swipe,3467,32,0.92,0.58,323.04
+Food & Grocery,Bars & nightclubs,Chip,25642,234,0.91,0.57,6088.75
+Food & Grocery,Bars & nightclubs,Swipe,5328,48,0.9,0.56,1213.66
+Fuel & Auto,Car washes,Chip,4112,36,0.88,0.55,549.36
+Retail,Book stores,Swipe,5453,44,0.81,0.5,1220.68
+Retail,Book stores,Chip,24595,193,0.78,0.49,5573.5
+Services,Freight & local delivery,Chip,9647,69,0.72,0.45,1026.48
+Services,Postal services,Chip,9709,69,0.71,0.44,1045.27
+Food & Grocery,Liquor stores,Chip,12838,84,0.65,0.41,946.06
+Travel & Transport,Taxis & rideshare,Swipe,6267,40,0.64,0.4,1065.23
+Services,Postal services,Swipe,2653,15,0.57,0.35,231.51
+Travel & Transport,Airlines (branded),Chip,2451,12,0.49,0.31,7956.06
+Services,Freight & local delivery,Swipe,2634,8,0.3,0.19,117.23

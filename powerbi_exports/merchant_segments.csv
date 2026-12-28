@@ -1,0 +1,4 @@
+segment,merchants,spend_2019,share_of_spend_pct,spend_per_merchant,failure_rate_pct
+1. High (top 10%),3494,70858744.38,88.07,20280.12,1.67
+2. Medium (next 30%),10482,7584531.52,9.43,723.58,1.26
+3. Low (bottom 60%),20960,2016769.94,2.51,96.22,1.08

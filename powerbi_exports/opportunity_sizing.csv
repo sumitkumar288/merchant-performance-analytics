@@ -1,0 +1,91 @@
+lever,category,unrecovered_failures,unrecovered_value,win_back_at_25pct,priority
+Online card details entry error,Tolls & bridge fees,480,16634.66,4158.66,1
+Online card details entry error,Telecom services,137,15107.33,3776.83,2
+Online card details entry error,Utilities,94,10192.95,2548.24,3
+Online card details entry error,Cable & streaming TV,71,9895.57,2473.89,4
+Technical glitch,Money transfer,91,9460.0,2365.0,5
+Online card details entry error,Travel agencies,41,8797.68,2199.42,6
+Technical glitch,Hotels (branded),40,8584.75,2146.19,7
+Technical glitch,Grocery stores,312,7788.72,1947.18,8
+Technical glitch,Wholesale clubs,132,7610.72,1902.68,9
+Online card details entry error,Department stores,148,7582.82,1895.71,10
+Online card details entry error,Taxis & rideshare,282,7069.36,1767.34,11
+Technical glitch,Department stores,99,5763.72,1440.93,12
+Online card details entry error,Insurance,28,5763.55,1440.89,13
+Technical glitch,Utilities,47,5520.57,1380.14,14
+Technical glitch,Airlines (branded),6,5386.95,1346.74,15
+Technical glitch,Drug stores & pharmacies,146,5361.58,1340.4,16
+Technical glitch,Auto service shops,97,4851.15,1212.79,17
+Technical glitch,Service stations,126,4599.1,1149.78,18
+Technical glitch,Restaurants,171,4268.41,1067.1,19
+Technical glitch,Telecom services,39,4161.41,1040.35,20
+Technical glitch,Car rental (branded),16,3144.89,786.22,21
+Technical glitch,Convenience & specialty food,136,3051.28,762.82,22
+Technical glitch,Fast food,93,2464.59,616.15,23
+Technical glitch,Taxis & rideshare,95,2309.74,577.43,24
+Technical glitch,Tolls & bridge fees,55,1997.51,499.38,25
+Online card details entry error,Online casinos,23,1988.84,497.21,26
+Online card details entry error,Theatre & event tickets,28,1959.41,489.85,27
+Technical glitch,Building materials,35,1715.48,428.87,28
+Technical glitch,Dentists,10,1661.28,415.32,29
+Technical glitch,Betting & casinos,10,1612.58,403.14,30
+Technical glitch,Discount stores,49,1537.41,384.35,31
+Technical glitch,Insurance,9,1508.77,377.19,32
+Technical glitch,Theatre & event tickets,14,1336.09,334.02,33
+Technical glitch,Commuter transport,20,1303.5,325.88,34
+Technical glitch,Home furnishings,23,1275.09,318.77,35
+Online card details entry error,Cleaning services,33,1246.67,311.67,36
+Technical glitch,Beauty & barber shops,26,1164.78,291.19,37
+Technical glitch,Legal services,3,1124.53,281.13,38
+Technical glitch,Family clothing,21,1075.55,268.89,39
+Online card details entry error,Digital media,76,984.96,246.24,40
+Technical glitch,Hospitals,2,939.48,234.87,41
+Technical glitch,Airlines (other),1,906.75,226.69,42
+Technical glitch,Cable & streaming TV,5,902.78,225.69,43
+Technical glitch,Bars & nightclubs,34,836.46,209.12,44
+Technical glitch,Travel agencies,3,801.44,200.36,45
+Technical glitch,Art & craft supplies,18,745.34,186.34,46
+Technical glitch,Movie theatres,28,725.91,181.48,47
+Technical glitch,Book stores,34,716.52,179.13,48
+Technical glitch,Hotels & lodging (other),4,649.33,162.33,49
+Online card details entry error,Airlines (other),2,545.46,136.37,50
+Technical glitch,Doctors,4,539.35,134.84,51
+Technical glitch,Hardware stores,9,461.66,115.41,52
+Online card details entry error,Amusement parks,4,455.77,113.94,53
+Online card details entry error,Electronics stores,2,407.42,101.85,54
+Online card details entry error,Computers & peripherals,1,401.95,100.49,55
+Technical glitch,Liquor stores,32,364.79,91.2,56
+Online card details entry error,Family clothing,9,359.03,89.76,57
+Online card details entry error,Books & periodicals,9,342.11,85.53,58
+Technical glitch,Medical services (other),6,329.19,82.3,59
+Online card details entry error,Shoe stores,5,319.98,80.0,60
+Technical glitch,Podiatrists,2,287.42,71.85,61
+Online card details entry error,Florists & nursery,10,271.0,67.75,62
+Online card details entry error,Security services,8,264.68,66.17,63
+Technical glitch,Postal services,15,258.42,64.61,64
+Technical glitch,Amusement parks,1,226.33,56.58,65
+Technical glitch,Freight & local delivery,15,205.38,51.35,66
+Technical glitch,Chiropractors,2,185.28,46.32,67
+Technical glitch,Car washes,11,169.33,42.33,68
+Technical glitch,Opticians,2,168.87,42.22,69
+Technical glitch,Sports apparel,4,154.62,38.66,70
+Technical glitch,Online casinos,2,154.09,38.52,71
+Technical glitch,Shoe stores,3,150.9,37.73,72
+Technical glitch,Women's clothing,3,149.99,37.5,73
+Technical glitch,Antique shops,1,149.38,37.34,74
+Online card details entry error,Digital games,3,142.84,35.71,75
+Technical glitch,Jewellery & precious stones,1,127.39,31.85,76
+Technical glitch,Digital media,10,127.05,31.76,77
+Technical glitch,Laundry services,5,125.73,31.43,78
+Technical glitch,Accounting,1,124.68,31.17,79
+Technical glitch,Furniture stores,1,123.7,30.93,80
+Technical glitch,Security services,3,90.19,22.55,81
+Technical glitch,Cleaning services,2,85.35,21.34,82
+Technical glitch,Garden supplies,2,69.31,17.33,83
+Technical glitch,Electronics stores,2,66.76,16.69,84
+Technical glitch,Horse & dog racing,1,65.41,16.35,85
+Technical glitch,Books & periodicals,1,51.48,12.87,86
+Technical glitch,Bus lines,1,51.09,12.77,87
+Technical glitch,Florists & nursery,1,13.47,3.37,88
+Technical glitch,Heating & plumbing contractors,1,11.03,2.76,89
+Technical glitch,Gift shops,1,8.1,2.02,90

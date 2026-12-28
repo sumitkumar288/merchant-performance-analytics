@@ -1,0 +1,8 @@
+check_name,issues
+Every raw row is loaded or a removed duplicate,0
+Row count matches the load audit,0
+Missing key fields,0
+Category codes missing from lookup,0
+Unknown payment channel,0
+Failed payments without a reason,0
+Refund flag disagrees with amount sign,0
